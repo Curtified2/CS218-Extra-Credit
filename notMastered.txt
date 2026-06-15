@@ -1,0 +1,1 @@
+The topics I feel I have yet to master are correctly pushing and popping from the stack and assigning arguments correctly with rbp. I will be practicing doing this on Assignment 5 as well as reviewing the textbook on the subject.
